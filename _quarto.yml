@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: " - Data Science Portfolio"
+  title: "Kyler Edwards - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
   repo-url: https://github.com/edwardskyler4/edwardskyler4.github.io
@@ -10,7 +10,7 @@ website:
 
   page-footer: 
     border: true
-    left: "Kyler©"
+    left: "Kyler Edwards ©"
     right: 
       - icon: linkedin
         href: https://github.com/edwardskyler4
