@@ -1,91 +1,58 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Kyler Edwards's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Kyler Edwards
+Project Manager and Software Developer
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="mailto:edwardskyler4@gmail.com">edwardskyler4@gmail.com</a>
+| (720) 532-7614
+| <a href="https://www.linkedin.com/in/kyler-edwards4/">LinkedIn</a>
+| <a href="https://github.com/edwardskyler4">GitHub</a>
 </div>
 
+## Profile
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Project manager and software developer passionate about bridging the gap between business and clients through empathy and modern technology, including AI.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`April 2023 - December 2027`
+__Brigham Young University-Idaho__, Rexburg, Idaho
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Bachelor of Science in Computer Science
+- Secondary focus in Communication and Spanish
+- GPA: 3.63
+- Relevant coursework: Programming with Classes, Cloud Foundations, SQL, Data Structures, Intro to Linux, Discrete Mathematics, Interpersonal Communications, and Organizational Principles
 
-- Sizar
+## Relevant Experience
 
-`1667 - death`
-__Trinity College, Cambridge__
+`October 2025 - December 2025`
+__AI Project Lead, BYU-Idaho AI Society__, Rexburg, Idaho
 
-- Fellow
+- Developed a chatbot assistant for the Hamilton, Tennessee, government website using PyTorch, Playwright, and spaCy to enable retrieval-augmented generation.
+- Collaborated with the product owner to ensure the project fulfilled client requirements.
+- Managed code through a shared Git repository and led a team of five developers through project completion and data-security requirements.
 
+`September 2024 - December 2025`
+__Accessibility Specialist, Brigham Young University-Idaho__, Rexburg, Idaho
 
+- Created TypeScript-based workspace automation tools with AI support, increasing accessibility-analysis efficiency by 68.6%.
+- Crafted and improved an AI persona that trained new hires across six specialties.
+- Led Agile development projects across six teams and supported more than ten university organizations.
+- Led and trained a team of seven in remediating more than 2,000 online documents.
 
-## Awards
+`September 2023 - September 2025`
+__Product Manager, FindYourDime.com__, Remote
 
-`2012`
-President, *Royal Society*, London, UK
+- Documented progress, milestones, and project status to identify opportunities for process improvement.
+- Collaborated weekly with the founder to align business milestones and software development.
+- Supported project management using Jira and Google Gemini.
 
-Associate, *French Academy of Science*, Paris, France
+## Skills
 
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- **Programming:** Python, SQL, JavaScript, TypeScript, C#, Bash
+- **Technical:** Git, PyTorch, spaCy, Vim, Linux system management, AWS, Jira
+- **Project and interpersonal:** Agile project management, AI prompt engineering, conflict management, listening, and user interviews
